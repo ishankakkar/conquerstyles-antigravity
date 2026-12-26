@@ -1,0 +1,26 @@
+{
+  "name": "conquerstyles",
+  "displayName": "ConquerStyles",
+  "version": "1.2.10",
+  "description": "One consistent style across everything your AI makes: build from finished pieces and kits, save your own style, restyle, and check the result.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Find me 4 bold hero options and show me previews",
+    "Take the style from my site's stylesheet and build a pricing section in it",
+    "Check this page against good design rules and list what to fix"
+  ],
+  "author": {
+    "name": "BuyLifetimeApps"
+  },
+  "homepage": "https://conquerstyles.com",
+  "repository": "https://github.com/ishankakkar/conquerstyles-antigravity",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "style",
+    "design-system",
+    "brand",
+    "web",
+    "mcp"
+  ]
+}
